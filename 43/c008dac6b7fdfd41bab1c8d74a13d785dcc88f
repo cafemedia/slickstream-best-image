@@ -1,0 +1,38 @@
+lib/httpRequest.js
+  s_d62cb475d794f0::t_90eb223e3f4c6f 1-21
+test/best-image_test.js
+  s_d62cb475d794f0::t_75a0d6325ad3cd 572-573
+  s_d62cb475d794f0::t_f9c28bc1ba8b6e 509-514
+  s_d62cb475d794f0::t_90eb223e3f4c6f 9
+lib/best-image.js
+  s_d62cb475d794f0::t_90eb223e3f4c6f 21
+lib/callbackDataBus.js
+  s_d62cb475d794f0::t_2b1f223f460eee 1-52,54-58,62-69
+  s_d62cb475d794f0::t_fea5aa02bf972a 53,59-61
+lib/checkImageUrl.js
+  s_d62cb475d794f0::t_366ee116127fd3 255-274,279-292,312
+  s_d62cb475d794f0::t_2b1f223f460eee 11
+lib/docImageParse.js
+  s_d62cb475d794f0::t_f9caba9e426cdb 40
+  s_d62cb475d794f0::t_90eb223e3f4c6f 10,36,133,163
+package.json
+  s_d62cb475d794f0::t_21a64761dd82e1 23,38-40
+  s_d62cb475d794f0::t_4c75d59f8f3b2b 29,31,36-37
+  s_d62cb475d794f0::t_90eb223e3f4c6f 22,24,27-28,32,34,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.9",
+  "base_commit_sha": "43c008dac6b7fdfd41bab1c8d74a13d785dcc88f",
+  "prompts": {},
+  "sessions": {
+    "s_d62cb475d794f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e4122-d858-7851-be6d-561a57fceb10",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Ian Bolf <ibolf@raptive.com>"
+    }
+  }
+}
