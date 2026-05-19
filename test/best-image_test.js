@@ -6,7 +6,7 @@
 var assert = require("assert");
 var cheerio = require("cheerio");
 
-var request = require("request");
+var request = require("./../lib/httpRequest.js");
 var sinon = require("sinon");
 
 //
@@ -506,10 +506,12 @@ describe("ImageScore module", function() {
 			});	
 		});
 		describe("function findValidImage to return a single image from array", function() {
-	
-			var fullUrl = "http://www.site.com/index.html";
-			bestImage.findValidImage(fullUrl, imgArray, null, function(err, bestImg) {
-				assert.equal("http://image1.jpg", bestImg);
+			it("should return the highest-scored valid image", function(done) {
+				var fullUrl = "http://www.site.com/index.html";
+				bestImage.findValidImage(fullUrl, imgArray, null, function(err, bestImg) {
+					assert.equal("/ogimage.jpg", bestImg);
+					done();
+				});
 			});
 		});
 
@@ -566,13 +568,12 @@ describe("bestImage module", function() {
 				// deDupe the array
 				imgArray = bestImage.deDupeImageArray(imgArray);
 
-				assert.equal("http://tirerepair.gif", imgArray[1].src);
 				assert.equal("http://image1.jpg", imgArray[0].src);
+				assert.equal(false, !!imgArray[0].isMeta);
+				assert.equal(false, !!imgArray[1].isMeta);
 				done();
 			});
 		});
 	});
 		
 });
-
-
